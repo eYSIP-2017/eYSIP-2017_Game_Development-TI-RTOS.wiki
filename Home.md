@@ -1,3 +1,5 @@
 Welcome to the eYSIP-2017_Game_Development-TI-RTOS wiki!
 
 Real Time Systems is the reactive embedded systems where system has to perform various tasks within timeline. There are various software architecture for programming Real Time Systems. So this project deals with various concepts of Real Time Systems and developing various exercises based on TI-RTOS. This project aims at developing software modules which will form the basis for any game that can be developed on the console.
+
+IDE used is Code Composer Studio 7 for Mac, which does not support certain TI devices, but otherwise is straightforward to install. Tivaware, a software suite for Tiva C development has no Mac version, hence used Tivaware Windows .exe, renamed to .zip, and extracted into CCS home folder. Thereafter, the process is identical to that on Windows. No hassles regarding drivers and debugging.
