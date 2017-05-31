@@ -1,6 +1,13 @@
 ### Up until 29 May 2017
-* Installed CCS 7 on Mac, Ran Lab 0 Test Code.
+* Installed CCS 7 on Mac, installed Tivaware, Ran Lab 0 Test Code.
 * Completed assigned Lab 1, worked with GPIO setup and manipulation.
 * Completed Lab 2, worked with Timers, Interrupts, implemented Switch Debouncing State Machine.
-* Completed Lab 3, worked with PWM, Servo PWM.
-* Completed Lab 4, worked with ADC and UART, made real time scatter plot using Python.
+* Completed Lab 3, worked with PWM, performed experiments on on-board LEDs, worked on Servo PWM.
+* Completed Lab 4, worked with ADC and UART, made real time scatter plot of Thumb Joystick using Python.
+### 30 May 2017
+* Studied tutorials on GLCD.
+* Created headers for the console configuration, GLCD interface.
+* Faced problems with LCD Backlight.
+### 31 May 2017
+* Completed Lab 5, worked with GLCD and console. Finished all three problem statements up until displaying a time variable moving animation.
+* Completed Lab 6, installed TI-RTOS, imported example PWM_LED code and executed.
