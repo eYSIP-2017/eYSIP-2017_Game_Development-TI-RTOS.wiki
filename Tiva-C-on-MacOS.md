@@ -6,3 +6,6 @@
 
 #### Running first code:
    Running the code on the MCU is identical to that on Windows, as given in the Lab 0 handout. No hassles regarding drivers and debugging.
+
+#### TI-RTOS Installation:
+   Followed the same procedure as in Linux, and used the Resource Explorer for installation of TI-RTOS and XDC Tools. No incompatability issues.
