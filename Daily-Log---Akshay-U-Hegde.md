@@ -11,3 +11,6 @@
 ### 31 May 2017
 * Completed Lab 5, worked with GLCD and console. Finished all three problem statements up until displaying a time variable moving animation.
 * Completed Lab 6, installed TI-RTOS, imported example PWM_LED code and executed.
+### 1 June 2017
+* Finished tutorials, and developed a basic understanding of tasks, semaphores and the mechanism of TI-RTOS. Worked with XGCONF for Tiva C Configuration.
+* Completed Lab 7, implemented primitive scheduling using RTOS, HWI, tasks and semaphores.
