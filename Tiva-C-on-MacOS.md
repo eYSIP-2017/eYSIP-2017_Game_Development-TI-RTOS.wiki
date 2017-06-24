@@ -14,4 +14,4 @@
    Quantum Framework has only limited support for macOS. QM Modelling tool is completely supported but the QPC framework required porting over from Linux. Also gnu-make and GNU ARM Toolchain ported over from Windows. 
 
 #### BIN file dump Issues
-    Able to generate bin file from the makefile in example code, but code dumping an issue, with UniFlash programmer completely erasing code on Tiva C to the point where further code cannot be dumped unless completely reset using LMFlash Programmer.
+   Able to generate bin file from the makefile in example code, but code dumping an issue, with UniFlash programmer completely erasing code on Tiva C to the point where further code cannot be dumped unless completely reset using LMFlash Programmer.
