@@ -9,3 +9,9 @@
 
 #### TI-RTOS Installation:
    Followed the same procedure as in Linux, and used the Resource Explorer for installation of TI-RTOS and XDC Tools. No incompatability issues.
+
+#### Quantum Framework Issues
+   Quantum Framework has only limited support for macOS. QM Modelling tool is completely supported but the QPC framework required porting over from Linux. Also gnu-make and GNU ARM Toolchain ported over from Windows. 
+
+#### BIN file dump Issues
+    Able to generate bin file from the makefile in example code, but code dumping an issue, with UniFlash programmer completely erasing code on Tiva C to the point where further code cannot be dumped unless completely reset using LMFlash Programmer.
