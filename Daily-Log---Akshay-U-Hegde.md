@@ -56,22 +56,30 @@
 #### 16 June 2017
 * Implemented accurate millis and micros function. Played the Star Wars Theme, Game of Thrones Theme, Mary Had a Little Lamb and the Super Mario Bros Theme. 
 * Implemented the ball movement using simple state machine.
-#### 17 June
+#### 17 June 2017
 * Initial collision detection implemented between ball and blocks.
 * Also implemented paddle movement using ADC(directly mapped). Very basic working model of the game.
-#### 19 June
+#### 19 June 2017
 * Began porting of Breakout to RTOS. Encountered several ADC and Interrupt errors. Unable to debug.
-#### 20 June
+#### 20 June 2017
 * Successfully debugged ADC and Interrupt issues(ADC initialization syntax error, Interrupt error in XGConf script). Working Breakout Game in RTOS.
-#### 21 June
+#### 21 June 2017
 * Made complete ASCII character set in 2 different font sizes for use with GLCD, with custom libraries for display. 
 * Second Progress Presentation complete.
-#### 22 June
+#### 22 June 2017
 * Added Initial Screen, Menu Screen, Instructions Screen, Game Over Screen. 
 * Implemented Scoring Mechanism and Cursor implementation for Menu navigation.
-#### 23 June
+#### 23 June 2017
 * Added Lives System, Life Animation, Death System, Difficulty, Variable Ball Speeds, Credits Screen and integrated music, beeps, and small transition music.
-#### 24 June
+#### 24 June 2017
 * Improved some of the present music in the Tones library. 
-* Miscellaneous gameplay improvements and rebalance of mechanics. 
-* Added victory condition and Victory Screen.
+* Miscellaneous gameplay improvements and rebalance of mechanics(Difficulty dependent Health system, etc)
+* Added victory condition and Victory Screen. Game in Alpha.
+#### 26 June 2017
+* Further gameplay rebalance, change of brick size from 12x8 to 16x8.
+* Debugged a recurring error of half the screen being initialized.
+* Game in Beta.
+#### 27 June 2017
+* Documented Vending Machine Code. Made poster for presentation.
+* Edited Timed Bomb Code.
+* Additional debugging of Breakout(Reset of lives).
