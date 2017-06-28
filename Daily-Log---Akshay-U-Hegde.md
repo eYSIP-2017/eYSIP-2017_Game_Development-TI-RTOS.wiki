@@ -80,6 +80,10 @@
 * Debugged a recurring error of half the screen being initialized.
 * Game in Beta.
 #### 27 June 2017
-* Documented Vending Machine Code. Made poster for presentation.
+* Documented Vending Machine Code. Made poster for final demo.
 * Edited Timed Bomb Code.
 * Additional debugging of Breakout(Reset of lives).
+#### 28 June 2017
+* Fully documented Breakout Code. 
+* Added Vibration on death using vibration motor interfaced with the console.
+* Issues with vibration motor not starting everytime.
